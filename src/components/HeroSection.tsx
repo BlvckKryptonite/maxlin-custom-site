@@ -68,42 +68,42 @@ export const HeroSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             <Button 
               onClick={() => scrollToSection('#contact')}
-              className="btn-hero-primary text-lg px-8 py-6 h-auto"
+              className="btn-hero-primary text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 h-auto"
             >
               Get a Quote
-              <ArrowRight className="ml-2 h-5 w-5" />
+              <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
             </Button>
             <Button 
               onClick={() => scrollToSection('#services')}
-              className="btn-hero-outline text-lg px-8 py-6 h-auto"
+              className="btn-hero-outline text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 h-auto"
             >
               Our Services
-              <Play className="ml-2 h-5 w-5" />
+              <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
             </Button>
           </div>
 
           {/* Stats */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-3xl mx-auto animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
-            <div className="text-center">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-sm rounded-full mb-4">
-                <Award className="h-8 w-8" />
+          <div className="flex justify-center gap-6 md:gap-8 max-w-3xl mx-auto overflow-x-auto pb-2 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
+            <div className="text-center flex-shrink-0">
+              <div className="inline-flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-white/10 backdrop-blur-sm rounded-full mb-2 sm:mb-4">
+                <Award className="h-6 sm:h-8 w-6 sm:w-8" />
               </div>
-              <div className="text-3xl font-bold">18+</div>
-              <div className="text-white/80">Years Experience</div>
+              <div className="text-2xl sm:text-3xl font-bold">18+</div>
+              <div className="text-white/80 text-sm sm:text-base whitespace-nowrap">Years Experience</div>
             </div>
-            <div className="text-center">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-sm rounded-full mb-4">
-                <Users className="h-8 w-8" />
+            <div className="text-center flex-shrink-0">
+              <div className="inline-flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-white/10 backdrop-blur-sm rounded-full mb-2 sm:mb-4">
+                <Users className="h-6 sm:h-8 w-6 sm:w-8" />
               </div>
-              <div className="text-3xl font-bold">500+</div>
-              <div className="text-white/80">Happy Clients</div>
+              <div className="text-2xl sm:text-3xl font-bold">500+</div>
+              <div className="text-white/80 text-sm sm:text-base whitespace-nowrap">Happy Clients</div>
             </div>
-            <div className="text-center">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-white/10 backdrop-blur-sm rounded-full mb-4">
-                <Shield className="h-8 w-8" />
+            <div className="text-center flex-shrink-0">
+              <div className="inline-flex items-center justify-center w-12 sm:w-16 h-12 sm:h-16 bg-white/10 backdrop-blur-sm rounded-full mb-2 sm:mb-4">
+                <Shield className="h-6 sm:h-8 w-6 sm:w-8" />
               </div>
-              <div className="text-3xl font-bold">100%</div>
-              <div className="text-white/80">Satisfaction</div>
+              <div className="text-2xl sm:text-3xl font-bold">100%</div>
+              <div className="text-white/80 text-sm sm:text-base whitespace-nowrap">Satisfaction</div>
             </div>
           </div>
         </div>

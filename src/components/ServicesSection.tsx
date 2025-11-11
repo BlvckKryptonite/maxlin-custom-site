@@ -1,4 +1,4 @@
-import { Building2, Bug, Home, Construction, PartyPopper, Droplets, Wrench, GraduationCap, Trees } from 'lucide-react';
+import { Building2, Bug, Home, Construction, PartyPopper, Droplets, Wrench, GraduationCap, Trees, Sparkles, Shield, Briefcase } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 export const ServicesSection = () => {
@@ -56,6 +56,24 @@ export const ServicesSection = () => {
       title: "Garden Maintenance",
       description: "Complete landscaping and garden maintenance services to keep your outdoor spaces beautiful.",
       color: "from-primary-light to-primary"
+    },
+    {
+      icon: Sparkles,
+      title: "Deep Cleaning",
+      description: "Intensive deep cleaning services for thorough sanitization and restoration of any space.",
+      color: "from-primary-dark to-primary-light"
+    },
+    {
+      icon: Shield,
+      title: "Disinfection Services",
+      description: "Professional disinfection and sanitization to protect against germs and viruses.",
+      color: "from-primary to-primary-light"
+    },
+    {
+      icon: Briefcase,
+      title: "Facility Management",
+      description: "Comprehensive facility management solutions for complete building maintenance.",
+      color: "from-primary-light to-primary-dark"
     }
   ];
 
@@ -82,7 +100,7 @@ export const ServicesSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8 mb-12">
           {services.map((service, index) => (
             <div 
               key={index} 

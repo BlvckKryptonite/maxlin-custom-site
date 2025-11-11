@@ -36,7 +36,7 @@ export const JourneySection = () => {
           </h3>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="flex flex-col gap-12">
           {/* Content */}
           <div className="animate-slide-in-left">
             <div className="prose prose-lg max-w-none">
@@ -85,7 +85,7 @@ export const JourneySection = () => {
               <img 
                 src="/lovable-uploads/ffaa6c66-6a7d-4b9d-8293-419ace041ac6.png"
                 alt="Maxlin Enterprise Limited team"
-                className="relative w-full h-[500px] object-cover rounded-2xl shadow-xl"
+                className="relative w-full h-auto object-cover rounded-2xl shadow-xl"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
             </div>
