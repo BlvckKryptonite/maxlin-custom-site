@@ -1,5 +1,6 @@
-import { Building2, Bug, Home, Construction, PartyPopper, Droplets, Wrench, GraduationCap, Trees, Sparkles, Shield, Briefcase } from 'lucide-react';
+import { Building2, Bug, Home, Construction, PartyPopper, Droplets, Wrench, GraduationCap, Trees } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 export const ServicesSection = () => {
   const services = [
@@ -56,24 +57,6 @@ export const ServicesSection = () => {
       title: "Garden Maintenance",
       description: "Complete landscaping and garden maintenance services to keep your outdoor spaces beautiful.",
       color: "from-primary-light to-primary"
-    },
-    {
-      icon: Sparkles,
-      title: "Deep Cleaning",
-      description: "Intensive deep cleaning services for thorough sanitization and restoration of any space.",
-      color: "from-primary-dark to-primary-light"
-    },
-    {
-      icon: Shield,
-      title: "Disinfection Services",
-      description: "Professional disinfection and sanitization to protect against germs and viruses.",
-      color: "from-primary to-primary-light"
-    },
-    {
-      icon: Briefcase,
-      title: "Facility Management",
-      description: "Comprehensive facility management solutions for complete building maintenance.",
-      color: "from-primary-light to-primary-dark"
     }
   ];
 
@@ -100,7 +83,8 @@ export const ServicesSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-8 mb-12">
+        {/* Desktop Grid */}
+        <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
           {services.map((service, index) => (
             <div 
               key={index} 
@@ -118,6 +102,31 @@ export const ServicesSection = () => {
               </p>
             </div>
           ))}
+        </div>
+
+        {/* Mobile Carousel */}
+        <div className="md:hidden mb-12">
+          <Carousel className="w-full">
+            <CarouselContent>
+              {services.map((service, index) => (
+                <CarouselItem key={index} className="basis-[85%]">
+                  <div className="service-card group h-full">
+                    <div className={`w-16 h-16 bg-gradient-to-r ${service.color} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
+                      <service.icon className="h-8 w-8 text-white" />
+                    </div>
+                    <h4 className="text-xl font-semibold mb-3 text-foreground group-hover:text-primary transition-colors">
+                      {service.title}
+                    </h4>
+                    <p className="text-muted-foreground leading-relaxed">
+                      {service.description}
+                    </p>
+                  </div>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="left-2" />
+            <CarouselNext className="right-2" />
+          </Carousel>
         </div>
 
         <div className="text-center animate-fade-in-up">

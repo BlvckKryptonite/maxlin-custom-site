@@ -36,9 +36,9 @@ export const JourneySection = () => {
           </h3>
         </div>
 
-        <div className="flex flex-col gap-12">
+        <div className="flex flex-col lg:flex-row gap-12 items-center">
           {/* Content */}
-          <div className="animate-slide-in-left">
+          <div className="animate-slide-in-left flex-1">
             <div className="prose prose-lg max-w-none">
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
                 Welcome to Maxlin Enterprise Limited, a Zambian-owned company that embarked on its journey 
@@ -78,16 +78,21 @@ export const JourneySection = () => {
             </div>
           </div>
 
-          {/* Image */}
-          <div className="animate-slide-in-right">
-            <div className="relative">
-              <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-primary-light/20 rounded-2xl blur-lg"></div>
-              <img 
-                src="/lovable-uploads/ffaa6c66-6a7d-4b9d-8293-419ace041ac6.png"
-                alt="Maxlin Enterprise Limited team"
-                className="relative w-full h-auto object-cover rounded-2xl shadow-xl"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-2xl"></div>
+          {/* Image - Desktop side-by-side, mobile below */}
+          <div className="animate-slide-in-right flex-1 w-full lg:w-auto">
+            <div className="relative group">
+              <div className="absolute -inset-4 bg-gradient-to-r from-primary/20 to-primary-light/20 rounded-2xl blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="relative overflow-hidden rounded-2xl shadow-2xl">
+                <img 
+                  src="/lovable-uploads/ffaa6c66-6a7d-4b9d-8293-419ace041ac6.png"
+                  alt="Maxlin Enterprise Limited team"
+                  className="relative w-full h-auto object-cover transform group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent"></div>
+                <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/60 to-transparent">
+                  <p className="text-white font-semibold text-lg">Excellence in Every Service</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

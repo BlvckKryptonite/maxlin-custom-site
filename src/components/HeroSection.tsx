@@ -33,7 +33,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-screen flex items-center overflow-hidden">
+    <section id="home" className="relative min-h-[85vh] md:min-h-[90vh] flex items-center overflow-hidden pb-8 md:pb-12">
       {/* Background Images */}
       {heroSlides.map((slide, index) => (
         <div
@@ -65,17 +65,17 @@ export const HeroSection = () => {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8 md:mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             <Button 
               onClick={() => scrollToSection('#contact')}
-              className="btn-hero-primary text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 h-auto"
+              className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
             >
               Get a Quote
               <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
             </Button>
             <Button 
               onClick={() => scrollToSection('#services')}
-              className="btn-hero-outline text-base sm:text-lg px-6 sm:px-8 py-4 sm:py-6 h-auto"
+              className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
             >
               Our Services
               <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />

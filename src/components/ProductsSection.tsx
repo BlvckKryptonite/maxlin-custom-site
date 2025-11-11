@@ -1,6 +1,7 @@
 import { ShoppingCart, ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from '@/components/ui/carousel';
 
 export const ProductsSection = () => {
   const featuredProducts = [
@@ -49,7 +50,8 @@ export const ProductsSection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        {/* Desktop Grid */}
+        <div className="hidden md:grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {featuredProducts.map((product, index) => (
             <Card 
               key={index} 
@@ -88,6 +90,46 @@ export const ProductsSection = () => {
               </CardContent>
             </Card>
           ))}
+        </div>
+
+        {/* Mobile Carousel */}
+        <div className="md:hidden mb-12">
+          <Carousel className="w-full">
+            <CarouselContent>
+              {featuredProducts.map((product, index) => (
+                <CarouselItem key={index} className="basis-[85%]">
+                  <Card className="group overflow-hidden hover:shadow-xl transition-all duration-300 border-0 bg-card h-full">
+                    <div className="relative overflow-hidden">
+                      <img 
+                        src={product.image} 
+                        alt={product.name}
+                        className="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    <CardContent className="p-6">
+                      <h4 className="text-lg font-semibold mb-2 group-hover:text-primary transition-colors">
+                        {product.name}
+                      </h4>
+                      <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+                        {product.description}
+                      </p>
+                      <Button 
+                        variant="outline" 
+                        size="sm" 
+                        className="w-full group-hover:bg-primary group-hover:text-primary-foreground transition-colors"
+                        onClick={() => scrollToSection('#contact')}
+                      >
+                        Request Quote
+                      </Button>
+                    </CardContent>
+                  </Card>
+                </CarouselItem>
+              ))}
+            </CarouselContent>
+            <CarouselPrevious className="left-2" />
+            <CarouselNext className="right-2" />
+          </Carousel>
         </div>
 
         <div className="text-center animate-fade-in-up">
