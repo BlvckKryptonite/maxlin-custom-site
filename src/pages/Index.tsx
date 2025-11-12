@@ -27,12 +27,12 @@ const Index = () => {
         <HeroSection />
         <JourneySection />
         <ServicesSection />
-        <ProductsSection />
+        {/* <ProductsSection /> */}
         <WhyMaxlinSection />
         <ClientsSection />
         <ProcessSection />
         <TestimonialsSection />
-        <NewsSection />
+        {/* <NewsSection /> */}
         <CTASection />
       </main>
       <Footer />

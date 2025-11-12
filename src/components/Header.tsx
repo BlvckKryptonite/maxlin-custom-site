@@ -37,7 +37,7 @@ export const Header = () => {
   return (
     <>
       {/* Top Contact Bar */}
-      <div className="bg-primary text-primary-foreground py-2 text-sm">
+      <div className="bg-[hsl(var(--footer-bg))] text-primary-foreground py-2 text-sm">
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">

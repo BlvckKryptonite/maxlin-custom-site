@@ -17,7 +17,7 @@ export const CTASection = () => {
   ];
 
   return (
-    <section className="py-20 bg-gradient-hero relative overflow-hidden">
+    <section className="py-20 bg-[hsl(var(--footer-bg))] relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10">
         <div className="absolute inset-0" style={{
