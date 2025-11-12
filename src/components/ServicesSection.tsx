@@ -8,55 +8,55 @@ export const ServicesSection = () => {
       icon: Building2,
       title: "Commercial Cleaning",
       description: "Professional office and commercial space cleaning services to maintain a pristine work environment.",
-      color: "from-primary to-primary-light"
+      color: "from-[hsl(var(--footer-bg))] to-[hsl(var(--footer-bg-light))]"
     },
     {
       icon: Bug,
       title: "Pest Control",
       description: "Comprehensive pest management solutions to keep your spaces safe and pest-free.",
-      color: "from-primary-light to-primary"
+      color: "from-[hsl(var(--footer-bg-light))] to-[hsl(var(--footer-bg))]"
     },
     {
       icon: Home,
       title: "Domestic Cleaning",
       description: "Reliable home cleaning services to keep your living spaces spotless and healthy.",
-      color: "from-primary to-primary-dark"
+      color: "from-[hsl(var(--footer-bg))] to-[hsl(var(--footer-bg-dark))]"
     },
     {
       icon: Construction,
       title: "On & Post Construction Cleaning",
       description: "Specialized cleaning for construction sites and post-construction cleanup services.",
-      color: "from-primary-dark to-primary"
+      color: "from-[hsl(var(--footer-bg-dark))] to-[hsl(var(--footer-bg))]"
     },
     {
       icon: PartyPopper,
       title: "Pre & Post Events Cleaning",
       description: "Event cleaning services to ensure your venue is pristine before and after your special occasions.",
-      color: "from-primary to-primary-light"
+      color: "from-[hsl(var(--footer-bg))] to-[hsl(var(--footer-bg-light))]"
     },
     {
       icon: Droplets,
       title: "Sanitary Services",
       description: "Complete sanitary and hygiene solutions for restrooms and washroom facilities.",
-      color: "from-primary-light to-primary-dark"
+      color: "from-[hsl(var(--footer-bg-light))] to-[hsl(var(--footer-bg-dark))]"
     },
     {
       icon: Wrench,
       title: "Water Vacuuming",
       description: "Professional water extraction and vacuuming services for flood damage and spills.",
-      color: "from-primary-dark to-primary-light"
+      color: "from-[hsl(var(--footer-bg-dark))] to-[hsl(var(--footer-bg-light))]"
     },
     {
       icon: GraduationCap,
       title: "Training",
       description: "Professional training programs for cleaning staff to ensure quality service delivery.",
-      color: "from-primary to-primary-dark"
+      color: "from-[hsl(var(--footer-bg))] to-[hsl(var(--footer-bg-dark))]"
     },
     {
       icon: Trees,
       title: "Garden Maintenance",
       description: "Complete landscaping and garden maintenance services to keep your outdoor spaces beautiful.",
-      color: "from-primary-light to-primary"
+      color: "from-[hsl(var(--footer-bg-light))] to-[hsl(var(--footer-bg))]"
     }
   ];
 
@@ -71,7 +71,7 @@ export const ServicesSection = () => {
     <section id="services" className="py-20 bg-background">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 animate-fade-in-up">
-          <h2 className="text-sm font-semibold text-primary mb-4 tracking-wide uppercase">
+          <h2 className="text-sm font-semibold text-[hsl(var(--footer-bg))] mb-4 tracking-wide uppercase">
             Our Services
           </h2>
           <h3 className="text-4xl md:text-5xl font-bold mb-6">
@@ -94,7 +94,7 @@ export const ServicesSection = () => {
               <div className={`w-16 h-16 bg-gradient-to-r ${service.color} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
                 <service.icon className="h-8 w-8 text-white" />
               </div>
-              <h4 className="text-xl font-semibold mb-3 text-foreground group-hover:text-primary transition-colors">
+              <h4 className="text-xl font-semibold mb-3 text-foreground group-hover:text-[hsl(var(--footer-bg))] transition-colors">
                 {service.title}
               </h4>
               <p className="text-muted-foreground leading-relaxed">
@@ -114,7 +114,7 @@ export const ServicesSection = () => {
                     <div className={`w-16 h-16 bg-gradient-to-r ${service.color} rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300`}>
                       <service.icon className="h-8 w-8 text-white" />
                     </div>
-                    <h4 className="text-xl font-semibold mb-3 text-foreground group-hover:text-primary transition-colors">
+                    <h4 className="text-xl font-semibold mb-3 text-foreground group-hover:text-[hsl(var(--footer-bg))] transition-colors">
                       {service.title}
                     </h4>
                     <p className="text-muted-foreground leading-relaxed">

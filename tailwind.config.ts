@@ -34,6 +34,11 @@ export default {
 					light: 'hsl(var(--primary-light))',
 					dark: 'hsl(var(--primary-dark))'
 				},
+				footer: {
+					DEFAULT: 'hsl(var(--footer-bg))',
+					light: 'hsl(var(--footer-bg-light))',
+					dark: 'hsl(var(--footer-bg-dark))'
+				},
 				secondary: {
 					DEFAULT: 'hsl(var(--secondary))',
 					foreground: 'hsl(var(--secondary-foreground))'
