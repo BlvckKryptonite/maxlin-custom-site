@@ -7,14 +7,14 @@ export const HeroSection = () => {
 
   const heroSlides = [
     {
-      title: "Your Trusted Hygiene Partner",
-      subtitle: "Professional cleaning and hygiene solutions across Zambia with over 18 years of excellence",
-      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
-    },
-    {
       title: "Experience Excellence in Every Service",
       subtitle: "From commercial cleaning to pest control - we deliver comprehensive solutions",
       image: "/lovable-uploads/336c835b-dcab-49b7-8746-1b2c121c6eb8.png"
+    },
+    {
+      title: "Your Trusted Hygiene Partner",
+      subtitle: "Professional cleaning and hygiene solutions across Zambia with over 18 years of excellence",
+      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
     }
   ];
 
@@ -68,20 +68,20 @@ export const HeroSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8 md:mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
             {currentSlide === 0 && (
               <Button 
-                onClick={() => scrollToSection('#contact')}
-                className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
-              >
-                Get a Quote
-                <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
-              </Button>
-            )}
-            {currentSlide === 1 && (
-              <Button 
                 onClick={() => scrollToSection('#services')}
                 className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
               >
                 Our Services
                 <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
+              </Button>
+            )}
+            {currentSlide === 1 && (
+              <Button 
+                onClick={() => scrollToSection('#contact')}
+                className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
+              >
+                Get a Quote
+                <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
               </Button>
             )}
           </div>
