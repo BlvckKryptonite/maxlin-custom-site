@@ -7,8 +7,8 @@ export const HeroSection = () => {
 
   const heroSlides = [
     {
-      title: "Your Trusted Partner for Clean, Safe, and Healthy Environments",
-      subtitle: "Professional cleaning and hygiene solutions across Zambia with 18+ years of excellence",
+      title: "Your Trusted Hygiene Partner",
+      subtitle: "Professional cleaning and hygiene solutions across Zambia with over 18 years of excellence",
       image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
     },
     {
@@ -33,7 +33,7 @@ export const HeroSection = () => {
   };
 
   return (
-    <section id="home" className="relative min-h-[85vh] md:min-h-[90vh] flex items-center overflow-hidden pb-8 md:pb-12">
+    <section id="home" className="relative min-h-[70vh] md:min-h-[90vh] flex items-center overflow-hidden pb-8 md:pb-12">
       {/* Background Images */}
       {heroSlides.map((slide, index) => (
         <div
@@ -42,7 +42,7 @@ export const HeroSection = () => {
             index === currentSlide ? 'opacity-100' : 'opacity-0'
           }`}
         >
-          <div className="absolute inset-0 bg-black/40 z-10"></div>
+          <div className="absolute inset-0 bg-black/30 z-10"></div>
           <img 
             src={slide.image} 
             alt="Professional cleaning service"
@@ -66,20 +66,24 @@ export const HeroSection = () => {
 
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8 md:mb-12 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-            <Button 
-              onClick={() => scrollToSection('#contact')}
-              className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
-            >
-              Get a Quote
-              <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
-            </Button>
-            <Button 
-              onClick={() => scrollToSection('#services')}
-              className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
-            >
-              Our Services
-              <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
-            </Button>
+            {currentSlide === 0 && (
+              <Button 
+                onClick={() => scrollToSection('#contact')}
+                className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
+              >
+                Get a Quote
+                <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
+              </Button>
+            )}
+            {currentSlide === 1 && (
+              <Button 
+                onClick={() => scrollToSection('#services')}
+                className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
+              >
+                Our Services
+                <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
+              </Button>
+            )}
           </div>
 
           {/* Stats */}
