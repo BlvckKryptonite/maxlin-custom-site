@@ -25,15 +25,15 @@ export const WhyMaxlinSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-background">
+    <section className="py-16 bg-background">
       <div className="container mx-auto px-4">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="animate-slide-in-left">
-            <h2 className="text-sm font-semibold text-primary mb-4 tracking-wide uppercase">
+            <h2 className="text-base font-semibold text-footer mb-4 tracking-wide uppercase">
               Why Choose Us
             </h2>
-            <h3 className="text-4xl md:text-5xl font-bold mb-6">
+            <h3 className="text-5xl md:text-6xl font-bold mb-6">
               Why Maxlin Enterprise Limited Stands Out
             </h3>
             <p className="text-muted-foreground text-lg leading-relaxed mb-8">
@@ -45,14 +45,14 @@ export const WhyMaxlinSection = () => {
             <div className="space-y-6">
               {reasons.map((reason, index) => (
                 <div key={index} className="flex items-start space-x-4 group">
-                  <div className="flex-shrink-0 w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all duration-300">
-                    <reason.icon className="h-6 w-6" />
+                  <div className="flex-shrink-0 w-14 h-14 bg-footer/10 rounded-xl flex items-center justify-center group-hover:bg-footer group-hover:text-white transition-all duration-300">
+                    <reason.icon className="h-7 w-7" />
                   </div>
                   <div>
-                    <h4 className="text-xl font-semibold mb-2 group-hover:text-primary transition-colors">
+                    <h4 className="text-xl font-semibold mb-2 group-hover:text-footer transition-colors">
                       {reason.title}
                     </h4>
-                    <p className="text-muted-foreground leading-relaxed">
+                    <p className="text-muted-foreground leading-relaxed text-base">
                       {reason.description}
                     </p>
                   </div>
