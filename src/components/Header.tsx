@@ -69,7 +69,7 @@ export const Header = () => {
             <div className="flex items-center justify-center lg:justify-start space-x-3 flex-1 lg:flex-none">
               <img src={maxlinEagleLogo} alt="Maxlin Enterprise Eagle Logo" className="h-14 w-auto" />
               <div className="block">
-                <h1 className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-[#0101ff] via-primary to-[#0101ff] bg-clip-text text-transparent">
+                <h1 className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-footer via-footer-light to-footer bg-clip-text text-transparent">
                   Maxlin Enterprise Limited
                 </h1>
               </div>

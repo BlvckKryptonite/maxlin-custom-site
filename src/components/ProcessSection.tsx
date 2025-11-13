@@ -29,11 +29,11 @@ const ProcessSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-background">
+    <section className="py-16 bg-background">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <p className="text-primary font-semibold mb-4 tracking-wider">Process</p>
-          <h2 className="text-4xl font-bold text-foreground mb-6">How It Works</h2>
+        <div className="text-center mb-12">
+          <p className="text-footer font-semibold mb-4 tracking-wider text-base">Process</p>
+          <h2 className="text-5xl md:text-6xl font-bold text-foreground mb-6">How It Works</h2>
         </div>
 
         {/* Desktop Grid */}
@@ -41,14 +41,14 @@ const ProcessSection = () => {
           {steps.map((step, index) => (
             <div key={index} className="text-center group">
               <div className="relative mb-6">
-                <div className="w-32 h-32 mx-auto bg-primary/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors duration-300 overflow-hidden">
+                <div className="w-36 h-36 mx-auto bg-footer/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-footer/20 transition-colors duration-300 overflow-hidden">
                   <img 
                     src={step.image} 
                     alt={step.title}
                     className="w-full h-full object-cover rounded-full"
                   />
                 </div>
-                <div className="absolute -top-2 -right-2 bg-primary text-primary-foreground text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                <div className="absolute -top-2 -right-2 bg-footer text-primary-foreground text-base font-bold w-10 h-10 rounded-full flex items-center justify-center">
                   {step.number}
                 </div>
               </div>
@@ -57,7 +57,7 @@ const ProcessSection = () => {
                 {step.title}
               </h3>
               
-              <p className="text-muted-foreground text-sm leading-relaxed">
+              <p className="text-muted-foreground text-base leading-relaxed">
                 {step.description}
               </p>
             </div>
@@ -72,14 +72,14 @@ const ProcessSection = () => {
                 <CarouselItem key={index} className="basis-[85%]">
                   <div className="text-center group p-6 bg-card rounded-2xl shadow-md h-full">
                     <div className="relative mb-6 flex justify-center">
-                      <div className="w-32 h-32 bg-primary/10 rounded-full flex items-center justify-center group-hover:bg-primary/20 transition-colors duration-300 overflow-hidden">
+                      <div className="w-36 h-36 bg-footer/10 rounded-full flex items-center justify-center group-hover:bg-footer/20 transition-colors duration-300 overflow-hidden">
                         <img 
                           src={step.image} 
                           alt={step.title}
                           className="w-full h-full object-cover rounded-full"
                         />
                       </div>
-                      <div className="absolute -top-2 right-[calc(50%-56px)] bg-primary text-primary-foreground text-sm font-bold w-8 h-8 rounded-full flex items-center justify-center">
+                      <div className="absolute -top-2 right-[calc(50%-64px)] bg-footer text-primary-foreground text-base font-bold w-10 h-10 rounded-full flex items-center justify-center">
                         {step.number}
                       </div>
                     </div>
