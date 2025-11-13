@@ -14,7 +14,7 @@ export const HeroSection = () => {
     {
       title: "Your Trusted Hygiene Partner",
       subtitle: "Professional cleaning and hygiene solutions across Zambia with over 18 years of excellence",
-      image: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+      image: "/lovable-uploads/hero-team.jpg"
     }
   ];
 
