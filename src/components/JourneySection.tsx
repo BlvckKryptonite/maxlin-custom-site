@@ -53,7 +53,7 @@ export const JourneySection = () => {
                   <div className="absolute -inset-6 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
                   <div className="relative overflow-hidden rounded-2xl shadow-2xl">
                     <img 
-                      src="/lovable-uploads/2b219e29-df11-4977-8428-e31ca186b69b.png"
+                      src="/lovable-uploads/discover-team.jpg"
                       alt="Maxlin Enterprise Team"
                       className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
                     />
@@ -100,7 +100,7 @@ export const JourneySection = () => {
               <div className="absolute -inset-6 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
               <div className="relative overflow-hidden rounded-2xl shadow-2xl">
                 <img 
-                  src="/lovable-uploads/2b219e29-df11-4977-8428-e31ca186b69b.png"
+                  src="/lovable-uploads/discover-team.jpg"
                   alt="Maxlin Enterprise Team"
                   className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
                 />
