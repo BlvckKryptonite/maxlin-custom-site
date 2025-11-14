@@ -36,33 +36,35 @@ export const JourneySection = () => {
           </h3>
         </div>
 
-        <div className="flex flex-col lg:flex-row gap-12 items-center">
-          {/* Content */}
-          <div className="animate-slide-in-left flex-1">
+        {/* Narrower content container for better readability */}
+        <div className="max-w-5xl mx-auto">
+          <div className="animate-slide-in-left">
             <div className="prose prose-lg max-w-none">
-              <p className="text-muted-foreground text-lg leading-relaxed mb-6">
+              <p className="text-muted-foreground text-lg leading-relaxed mb-8">
                 Welcome to Maxlin Enterprise Limited, a Zambian-owned company that embarked on its journey 
                 in 2006 as Maxlin Enterprise and later evolved into Maxlin Enterprise LTD upon its 
                 incorporation in 2010. Our story is a testament to dedication, integrity, and a commitment 
                 to excellence that has defined our path since the beginning.
               </p>
-              
-              {/* Image - between paragraphs (both mobile and desktop) */}
-              <div className="my-8">
-                <div className="relative group">
-                  <div className="absolute -inset-6 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
-                  <div className="relative overflow-hidden rounded-2xl shadow-2xl max-h-[400px] flex items-center justify-center bg-muted/30">
-                    <img 
-                      src="/lovable-uploads/discover-team.jpg"
-                      alt="Maxlin Enterprise Team"
-                      className="w-full h-auto max-h-[400px] object-contain transition-transform duration-500 group-hover:scale-105"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-footer/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-                  </div>
+            </div>
+            
+            {/* Image - prominent and properly sized */}
+            <div className="my-10">
+              <div className="relative group">
+                <div className="absolute -inset-4 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="relative overflow-hidden rounded-2xl shadow-2xl">
+                  <img 
+                    src="/lovable-uploads/discover-team.jpg"
+                    alt="Maxlin Enterprise Team"
+                    className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-footer/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 </div>
               </div>
-              
-              <p className="text-muted-foreground text-lg leading-relaxed mb-8">
+            </div>
+            
+            <div className="prose prose-lg max-w-none mb-10">
+              <p className="text-muted-foreground text-lg leading-relaxed">
                 From our humble origins, we have grown into a company that ensures a unique blend of 
                 expertise, personalized service, and environmental responsibility. Maxlin Enterprise 
                 Limited is more than just a service provider; we are your dedicated partner in creating 
@@ -71,7 +73,7 @@ export const JourneySection = () => {
             </div>
 
             {/* Features Grid */}
-            <div className="grid sm:grid-cols-2 gap-6">
+            <div className="grid sm:grid-cols-2 gap-6 mb-8">
               {features.map((feature, index) => (
                 <div key={index} className="flex items-start space-x-4">
                   <div className="flex-shrink-0 w-12 h-12 bg-footer/10 rounded-lg flex items-center justify-center">
@@ -85,7 +87,7 @@ export const JourneySection = () => {
               ))}
             </div>
 
-            <div className="mt-8 p-6 bg-footer/5 border border-footer/10 rounded-xl">
+            <div className="p-6 bg-footer/5 border border-footer/10 rounded-xl">
               <p className="text-footer font-medium text-lg">
                 "At Maxlin, our journey is built on dedication, honesty, and a passion for transforming 
                 spaces. We believe in creating not just environments but lasting impressions, reflecting 
@@ -93,7 +95,6 @@ export const JourneySection = () => {
               </p>
             </div>
           </div>
-
         </div>
       </div>
     </section>
