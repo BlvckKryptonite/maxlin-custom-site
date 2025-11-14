@@ -55,7 +55,7 @@ export const CTASection = () => {
             <Button 
               onClick={() => scrollToSection('#contact')}
               size="lg"
-              className="bg-white text-primary hover:bg-white/90 text-lg px-8 py-6 h-auto shadow-xl hover:shadow-2xl transition-all duration-300"
+              className="bg-white text-primary hover:bg-white/90 text-lg px-4 sm:px-8 py-6 h-auto shadow-xl hover:shadow-2xl transition-all duration-300"
             >
               <Phone className="mr-2 h-5 w-5" />
               Get Free Quote Now
@@ -64,7 +64,7 @@ export const CTASection = () => {
               onClick={() => scrollToSection('#services')}
               variant="outline" 
               size="lg"
-              className="border-white text-primary hover:bg-white hover:text-primary text-lg px-8 py-6 h-auto"
+              className="border-white text-primary hover:bg-white hover:text-primary text-lg px-4 sm:px-8 py-6 h-auto"
             >
               View Our Services
               <ArrowRight className="ml-2 h-5 w-5" />

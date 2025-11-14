@@ -1,73 +1,222 @@
-# Welcome to your Lovable project
+# Maxlin Enterprise Limited - Professional Cleaning Services Website
 
-## Project info
+![Maxlin Enterprise](public/lovable-uploads/336c835b-dcab-49b7-8746-1b2c121c6eb8.png)
 
-**URL**: https://lovable.dev/projects/3c6c8136-8d69-4eee-bac0-0456771b382d
+## About
 
-## How can I edit this code?
+Maxlin Enterprise Limited is Zambia's leading provider of comprehensive cleaning and hygiene solutions, serving both commercial and residential clients with excellence since 2006. This modern, responsive website showcases our 18+ years of expertise in delivering professional cleaning services across Zambia.
 
-There are several ways of editing your application.
+## 🌟 Key Features
 
-**Use Lovable**
+### Professional Service Showcase
+- **Comprehensive Service Catalog**: Display of all cleaning services including commercial cleaning, pest control, fumigation, carpet cleaning, and specialized hygiene solutions
+- **Product Portfolio**: Featured cleaning products and supplies available for purchase
+- **Interactive Hero Section**: Dynamic carousel showcasing our team and service offerings with smooth transitions
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/3c6c8136-8d69-4eee-bac0-0456771b382d) and start prompting.
+### User Experience
+- **Responsive Design**: Fully optimized for desktop, tablet, and mobile viewing experiences
+- **Smooth Animations**: Engaging fade-in and scroll animations throughout the site
+- **Loading Screen**: Professional branded loading experience with company logo
+- **Journey Section**: Visual storytelling of our company history and values
+- **Client Testimonials**: Rotating carousel of customer success stories
+- **Process Visualization**: Step-by-step breakdown of our service delivery approach
 
-Changes made via Lovable will be committed automatically to this repo.
+### Contact & Engagement
+- **Multiple CTAs**: Strategically placed call-to-action buttons for quote requests
+- **Contact Information**: Easily accessible phone and email contact details
+- **Service Navigation**: Smooth scroll functionality to different page sections
+- **Statistics Display**: Key company metrics showcasing experience and client satisfaction
 
-**Use your preferred IDE**
+### Content Management
+- **Blog Integration**: Three featured blog posts on cleaning tips and healthy home maintenance
+- **News Section**: Latest updates and company announcements
+- **Client Logos**: Showcase of major clients and partnerships
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠 Technology Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+### Frontend Framework
+- **React 18.3**: Modern component-based UI library
+- **TypeScript**: Type-safe development environment
+- **Vite**: Lightning-fast build tool and dev server
 
-Follow these steps:
+### Styling & UI
+- **Tailwind CSS**: Utility-first CSS framework with custom design system
+- **shadcn/ui**: High-quality, accessible UI component library built on Radix UI
+- **Lucide React**: Beautiful, customizable icon library
+- **Custom Animations**: Tailwind CSS animations with custom keyframes
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Additional Libraries
+- **React Router DOM**: Client-side routing and navigation
+- **TanStack Query**: Server state management
+- **Embla Carousel**: Touch-friendly carousel component
+- **React Hook Form**: Efficient form handling
+- **Date-fns**: Date utility library
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 📁 Project Structure
 
-# Step 3: Install the necessary dependencies.
-npm i
+```
+maxlin-enterprise/
+├── public/
+│   ├── lovable-uploads/       # Company images and assets
+│   ├── _redirects              # Netlify routing configuration
+│   ├── 404.html               # Custom 404 page
+│   └── favicon.png            # Company favicon (eagle logo)
+├── src/
+│   ├── assets/                # Static assets (logo)
+│   ├── components/
+│   │   ├── ui/               # Reusable UI components (shadcn)
+│   │   ├── Header.tsx        # Navigation header with CTA
+│   │   ├── HeroSection.tsx   # Dynamic hero carousel
+│   │   ├── JourneySection.tsx # Company story
+│   │   ├── ServicesSection.tsx # Service offerings
+│   │   ├── ProductsSection.tsx # Product catalog
+│   │   ├── WhyMaxlinSection.tsx # Value propositions
+│   │   ├── ClientsSection.tsx  # Client logos
+│   │   ├── ProcessSection.tsx  # Service process
+│   │   ├── TestimonialsSection.tsx # Customer reviews
+│   │   ├── NewsSection.tsx    # Latest updates
+│   │   ├── CTASection.tsx     # Final call-to-action
+│   │   ├── Footer.tsx         # Site footer
+│   │   └── LoadingScreen.tsx  # Branded loading experience
+│   ├── pages/
+│   │   ├── Index.tsx          # Home page
+│   │   ├── NotFound.tsx       # 404 error page
+│   │   └── blog/              # Blog post pages
+│   │       ├── HealthyHomeMaintenance.tsx
+│   │       ├── EcoFriendlyProducts.tsx
+│   │       └── KitchenCleaningTips.tsx
+│   ├── hooks/                 # Custom React hooks
+│   ├── lib/                   # Utility functions
+│   ├── App.tsx                # Root application component
+│   ├── main.tsx               # Application entry point
+│   └── index.css              # Global styles and design tokens
+├── tailwind.config.ts         # Tailwind configuration
+└── vite.config.ts             # Vite build configuration
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## 🎨 Design System
+
+### Color Palette
+The website uses a sophisticated color scheme with HSL values for easy theming:
+- **Primary Colors**: Deep blue (hsl(230, 85%, 40%)) for trust and professionalism
+- **Accent Colors**: Complementary tones for CTAs and highlights
+- **Neutral Tones**: Carefully selected grays for text and backgrounds
+- **Semantic Tokens**: All colors defined as CSS custom properties for consistency
+
+### Typography
+- **Headings**: Bold, modern font stack optimized for readability
+- **Body Text**: Clean, professional typography with optimal line height
+- **Responsive Sizing**: Fluid typography that scales across devices
+
+### Component Variants
+Custom button variants including:
+- `btn-hero-primary`: Gradient primary buttons for hero CTAs
+- Outline variants with hover states
+- Mobile-optimized padding and sizing
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js 18+ and npm
+- Git
+
+### Installation
+
+```bash
+# Clone the repository
+git clone <repository-url>
+
+# Navigate to project directory
+cd maxlin-enterprise
+
+# Install dependencies
+npm install
+
+# Start development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at `http://localhost:5173`
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+### Build for Production
 
-**Use GitHub Codespaces**
+```bash
+# Create optimized production build
+npm run build
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+# Preview production build locally
+npm run preview
+```
 
-## What technologies are used for this project?
+## 🌐 Deployment
 
-This project is built with:
+This project is configured for seamless deployment on Netlify with automatic routing and 404 handling. The site is deployed at: **maxlin-enterprise.com**
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+### Deployment Configuration
+- **_redirects**: SPA routing configuration for Netlify
+- **404.html**: Custom 404 page with automatic redirect
+- **Automatic SSL**: HTTPS enabled by default
+- **CDN Distribution**: Global content delivery for fast loading
 
-## How can I deploy this project?
+## 📱 Responsive Breakpoints
 
-Simply open [Lovable](https://lovable.dev/projects/3c6c8136-8d69-4eee-bac0-0456771b382d) and click on Share -> Publish.
+- **Mobile**: < 640px (sm)
+- **Tablet**: 640px - 1024px (md, lg)
+- **Desktop**: > 1024px (xl, 2xl)
 
-## Can I connect a custom domain to my Lovable project?
+All components are optimized for each breakpoint with mobile-first design approach.
 
-Yes, you can!
+## ✨ Key Pages
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+1. **Home Page** (`/`): 
+   - Dynamic hero section with service highlights
+   - Complete service overview
+   - Client testimonials and trust indicators
+   - Call-to-action sections
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+2. **Blog Posts**:
+   - `/blog/healthy-home-maintenance`: Tips for maintaining a healthy home
+   - `/blog/eco-friendly-products`: Guide to eco-friendly cleaning
+   - `/blog/kitchen-cleaning-tips`: Professional kitchen cleaning advice
+
+3. **404 Page**: Custom error page with navigation back to home
+
+## 🔧 Development Features
+
+### Code Quality
+- **TypeScript**: Full type safety across the codebase
+- **ESLint**: Code linting and style enforcement
+- **Component Organization**: Clear separation of concerns
+
+### Performance Optimizations
+- **Code Splitting**: Optimized bundle sizes with dynamic imports
+- **Image Optimization**: Compressed and properly sized images
+- **Lazy Loading**: Components and routes loaded on demand
+- **CSS Optimization**: Purged and minified styles in production
+
+### Development Tools
+- **Hot Module Replacement**: Instant updates during development
+- **TypeScript Checking**: Real-time type validation
+- **Vite Dev Server**: Lightning-fast development experience
+
+## 📞 Contact Information
+
+**Maxlin Enterprise Limited**
+- **Phone**: +260 979 927 525
+- **Email**: sales@maxlinenterprise.com
+- **Website**: [maxlin-enterprise.com](https://maxlin-enterprise.com)
+- **Location**: Serving clients across Zambia
+
+## 📄 License
+
+This project is proprietary software owned by Maxlin Enterprise Limited.
+
+## 🤝 Contributing
+
+This is a commercial project. For inquiries about contributing or collaboration, please contact the company directly.
+
+---
+
+**Built with ❤️ by Maxlin Enterprise Limited - Your Partner in Professional Cleaning Excellence**
+
+*Last Updated: November 2024*
