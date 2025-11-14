@@ -1,6 +1,4 @@
-# Maxlin Enterprise Limited - Professional Cleaning Services Website
-
-![Maxlin Enterprise](public/lovable-uploads/336c835b-dcab-49b7-8746-1b2c121c6eb8.png)
+# Maxlin Enterprise Limited - Custom Website
 
 ## About
 
@@ -199,24 +197,29 @@ All components are optimized for each breakpoint with mobile-first design approa
 - **TypeScript Checking**: Real-time type validation
 - **Vite Dev Server**: Lightning-fast development experience
 
-## 📞 Contact Information
-
-**Maxlin Enterprise Limited**
-- **Phone**: +260 979 927 525
-- **Email**: sales@maxlinenterprise.com
-- **Website**: [maxlin-enterprise.com](https://maxlin-enterprise.com)
-- **Location**: Serving clients across Zambia
-
 ## 📄 License
 
 This project is proprietary software owned by Maxlin Enterprise Limited.
 
 ## 🤝 Contributing
 
-This is a commercial project. For inquiries about contributing or collaboration, please contact the company directly.
+This is a commercial project. For inquiries about contributing or collaboration, please contact the company or lead developer for this project directly.
+
+---
+<p>
+  <strong>Built diligently by Muma Kalobwe</strong> —
+  <a href="mailto:mumathedeveloper@gmail.com?subject=Project%20Inquiry%20from%20GitHub&body=Hi%20Muma%2C%0A%0AI%20wanted%20to%20reach%20out%20regarding%20your%20project%20...">
+    📧 Email the developer
+  </a>
+</p>
+
+<button onclick="navigator.clipboard.writeText('mumathedeveloper@gmail.com'); this.innerText='✔ Copied!'"
+        style="padding: 8px 12px; background-color: #0366d6; color: white; border: none; border-radius: 6px; cursor: pointer; margin-top: 6px;">
+  📋 Copy Email to Clipboard
+</button>
 
 ---
 
-**Built with ❤️ by Maxlin Enterprise Limited - Your Partner in Professional Cleaning Excellence**
+**Maxlin Enterprise Limited - Your Partner in Professional Cleaning Excellence**
 
-*Last Updated: November 2024*
+*Last Updated: November 2025*
