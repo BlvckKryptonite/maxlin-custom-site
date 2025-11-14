@@ -9,7 +9,8 @@ export const HeroSection = () => {
     {
       title: "Experience Excellence in Every Service",
       subtitle: "From commercial cleaning to pest control - we deliver comprehensive solutions",
-      image: "/lovable-uploads/336c835b-dcab-49b7-8746-1b2c121c6eb8.png"
+      image: "/lovable-uploads/336c835b-dcab-49b7-8746-1b2c121c6eb8.png",
+      mobileImage: "/lovable-uploads/mobile-hero-1.jpg"
     },
     {
       title: "Your Trusted Hygiene Partner",
@@ -42,12 +43,19 @@ export const HeroSection = () => {
             index === currentSlide ? 'opacity-100' : 'opacity-0'
           }`}
         >
-          <div className="absolute inset-0 bg-black/30 z-10"></div>
+          <div className="absolute inset-0 bg-black/50 z-10"></div>
+          {/* Desktop Image */}
           <img 
             src={slide.image} 
             alt="Professional cleaning service"
-            className="w-full h-full object-cover object-center"
+            className="hidden md:block w-full h-full object-cover object-center"
             style={{ objectPosition: index === 1 ? 'center 20%' : 'center' }}
+          />
+          {/* Mobile Image */}
+          <img 
+            src={slide.mobileImage || slide.image} 
+            alt="Professional cleaning service"
+            className="md:hidden w-full h-full object-cover object-center"
           />
         </div>
       ))}
