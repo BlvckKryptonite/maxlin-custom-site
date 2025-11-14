@@ -1,8 +1,46 @@
-# Maxlin Enterprise Limited - Custom Website
+<div align="center">
+  <img src="src/assets/full-logo.png" alt="Maxlin Logo" height="80">
+  <br><br>
 
-## About
+<p align="center">
+  <!-- Project -->
+  <img src="https://img.shields.io/badge/Project-Maxlin%20Enterprise-blueviolet?style=flat-square" />
+  <img src="https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=flat-square" />
+
+  <!-- Tech Stack -->
+  <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-5.0-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vite-Bundler-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/TailwindCSS-Framework-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-Components-black?style=flat-square&logo=radixui&logoColor=white" />
+  <img src="https://img.shields.io/badge/Lucide%20React-Icons-black?style=flat-square" />
+
+  <!-- Tools -->
+  <img src="https://img.shields.io/badge/TanStack%20Query-Data%20Fetching-FF4154?style=flat-square&logo=reactquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/Embla%20Carousel-UI%20Carousel-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/React%20Hook%20Form-Forms-EC5990?style=flat-square&logo=reacthookform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Date--fns-Date%20Utilities-blue?style=flat-square" />
+
+  <!-- Deployment -->
+  <img src="https://img.shields.io/badge/Netlify-Deployment-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
+</p>
+
+</div>
 
 Maxlin Enterprise Limited is Zambia's leading provider of comprehensive cleaning and hygiene solutions, serving both commercial and residential clients with excellence since 2006. This modern, responsive website showcases our 18+ years of expertise in delivering professional cleaning services across Zambia.
+
+
+<div align="center">
+  <img src="src/assets/maxlin-mockup.png" alt="Desktop & Mobile Device Mockup" width="800">
+   <p align="center">
+      <br>
+  🔗 <a href="https://maxlin-custom-site.netlify.app/" target="_blank">Live Site: Maxlin on Netlify</a>
+</p>
+</div>
+
+
+<br><br>
+
 
 ## 🌟 Key Features
 
@@ -213,12 +251,15 @@ This is a commercial project. For inquiries about contributing or collaboration,
   </a>
 </p>
 
-<button onclick="navigator.clipboard.writeText('mumathedeveloper@gmail.com'); this.innerText='✔ Copied!'"
-        style="padding: 8px 12px; background-color: #0366d6; color: white; border: none; border-radius: 6px; cursor: pointer; margin-top: 6px;">
-  📋 Copy Email to Clipboard
-</button>
+Alternatively:
+
+```bash
+# Copy email directly
+mumathedeveloper@gmail.com
+```
 
 ---
+
 
 **Maxlin Enterprise Limited - Your Partner in Professional Cleaning Excellence**
 
