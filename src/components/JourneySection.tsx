@@ -47,15 +47,15 @@ export const JourneySection = () => {
                 to excellence that has defined our path since the beginning.
               </p>
               
-              {/* Image on Desktop - between paragraphs */}
-              <div className="hidden lg:block my-8">
+              {/* Image - between paragraphs (both mobile and desktop) */}
+              <div className="my-8">
                 <div className="relative group">
                   <div className="absolute -inset-6 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
-                  <div className="relative overflow-hidden rounded-2xl shadow-2xl">
+                  <div className="relative overflow-hidden rounded-2xl shadow-2xl max-h-[400px] flex items-center justify-center bg-muted/30">
                     <img 
                       src="/lovable-uploads/discover-team.jpg"
                       alt="Maxlin Enterprise Team"
-                      className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+                      className="w-full h-auto max-h-[400px] object-contain transition-transform duration-500 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-footer/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                   </div>
@@ -94,20 +94,6 @@ export const JourneySection = () => {
             </div>
           </div>
 
-          {/* Image - Mobile only (below content on mobile) */}
-          <div className="lg:hidden animate-slide-in-right w-full">
-            <div className="relative group">
-              <div className="absolute -inset-6 bg-gradient-to-r from-footer/30 to-footer-light/30 rounded-2xl blur-2xl opacity-90 group-hover:opacity-100 transition-opacity duration-300"></div>
-              <div className="relative overflow-hidden rounded-2xl shadow-2xl">
-                <img 
-                  src="/lovable-uploads/discover-team.jpg"
-                  alt="Maxlin Enterprise Team"
-                  className="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-footer/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
