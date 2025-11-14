@@ -69,7 +69,7 @@ export const HeroSection = () => {
             {currentSlide === 0 && (
               <Button 
                 onClick={() => scrollToSection('#services')}
-                className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
+                className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
               >
                 Our Services
                 <Play className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
@@ -78,7 +78,7 @@ export const HeroSection = () => {
             {currentSlide === 1 && (
               <Button 
                 onClick={() => scrollToSection('#contact')}
-                className="btn-hero-outline text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
+                className="btn-hero-primary text-sm sm:text-lg px-6 sm:px-8 py-3 sm:py-6 h-auto w-auto mx-auto sm:mx-0"
               >
                 Get a Quote
                 <ArrowRight className="ml-2 h-4 sm:h-5 w-4 sm:w-5" />
