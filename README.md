@@ -251,10 +251,9 @@ This is a commercial project. For inquiries about contributing or collaboration,
   </a>
 </p>
 
-Alternatively:
+- **Alternatively you can copy this email directly:**
 
 ```bash
-# Copy email directly
 mumathedeveloper@gmail.com
 ```
 
